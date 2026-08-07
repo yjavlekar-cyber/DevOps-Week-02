@@ -1,7 +1,7 @@
 # DevOps-Week 02 Project
 
 ## Project Overview
-This is a sample DevOps project for learning Git and GitHub collaboration.
+This is a sample DevOps project for learning Git and GitHub collaboration with hands on practice.
 
 ## Description
 A simple web application deployment project demonstrating DevOps best practices.
